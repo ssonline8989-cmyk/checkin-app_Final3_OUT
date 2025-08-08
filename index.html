@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>แบบฟอร์มเช็คเอาท์</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #f2f2f2;
+    }
+    .container {
+      max-width: 500px;
+      margin: auto;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      text-align: center;
+      color: #333;
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      color: #444;
+    }
+    input, textarea, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    .row {
+      display: flex;
+      gap: 10px;
+    }
+    .row > div {
+      flex: 1;
+    }
+    .radio-group {
+      margin-top: 5px;
+    }
+    .radio-group label {
+      margin-right: 15px;
+      display: inline-block;
+    }
+    .image-upload {
+      margin-top: 15px;
+    }
+    button {
+      width: 100%;
+      margin-top: 20px;
+      padding: 12px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>*** สำหรับเช็คเอาท์ ***</h2>
+
+    <label>ห้องพักเลขที่ :</label>
+    <input type="text">
+
+    <label>เช็คเอาท์วันที่ :</label>
+    <input type="date">
+
+    <label>เช็คเอาท์เวลา :</label>
+    <input type="time">
+
+    <label>ค่าใช้จ่ายเพิ่มเติม<br>(เบียร์ มาม่า โค้กซีโร่ โค้ก ชเวปส์)</label>
+    <input type="text">
+
+    <label>ยอดชำระ ณ วันเช็คเอาท์</label>
+    <input type="number">
+
+    <label>ช่องทางการชำระ:</label>
+    <div class="radio-group">
+      <label><input type="radio" name="pay1"> โอน</label>
+      <label><input type="radio" name="pay1"> เงินสด</label>
+    </div>
+
+    <label>ใช้จ่ายอื่นๆ โปรดระบุ</label>
+    <input type="text">
+
+    <label>ยอดชำระ:</label>
+    <input type="number">
+
+    <label>ช่องทางการชำระ:</label>
+    <div class="radio-group">
+      <label><input type="radio" name="pay2"> โอน</label>
+      <label><input type="radio" name="pay2"> เงินสด</label>
+    </div>
+
+    <label>ยอดคืนมัดจำกุญแจ</label>
+    <input type="number">
+
+    <label>ช่องทางการชำระ:</label>
+    <div class="radio-group">
+      <label><input type="radio" name="pay3"> โอน</label>
+      <label><input type="radio" name="pay3"> เงินสด</label>
+    </div>
+
+    <label>หมายเหตุ</label>
+    <textarea rows="3"></textarea>
+
+    <label class="image-upload">แนบรูปภาพ (ถ้ามี):</label>
+    <input type="file" accept="image/*">
+
+    <button onclick="window.print()">สรุปและแคปหน้าจอ</button>
+  </div>
+</body>
+</html>
